@@ -1,0 +1,81 @@
+
+
+Work Flow
+---------
+
+1. Dataset Collection
+
+	- Clean PCG files: Noise-free heart sound recordings.
+	- Metadata CSVs: Contain fileName, gender, age (days), and diagnosis.
+
+2. Preprocessing
+
+	- Audio loading: Read .wav files using librosa or similar libraries.
+	- Resampling: Standardize all recordings to the same sampling rate (e.g., 2000 Hz) for consistency.
+	- Noise filtering: Optional denoising using filters or wavelets, especially for noisy PCG files.
+	- Segmentation:
+		- Heart sounds are cyclical (S1 → systole → S2 → diastole).
+		- Segmentation divides each recording into individual cardiac cycles or fixed-length frames.
+		- Benefits:
+			- Expands dataset (more samples per file)
+			- Reduces irrelevant signal portions
+			- Aligns input for deep learning models (CNN/LSTM)
+
+3. Feature Extraction
+
+	- Audio Features:
+
+		- MFCCs: Capture spectral envelope (shape) of heart sounds.
+		- Time-domain features: RMS energy, zero-crossing rate, spectral centroid, bandwidth.
+	
+	- Metadata Features:
+	
+		- Gender: Encoded numerically (0/1).
+		- Age: Scaled or normalized.
+
+4. Train/Test Split
+
+	- Stratified split ensures all classes (diagnoses) are represented in each set.
+	- Typical split: 70% train, 15% validation, 15% test.
+	- Segmentation ensures multiple segments per recording are distributed in the sets to prevent leakage.
+
+5. Modeling
+
+	
+	- Deep Learning
+
+		- CNN
+		- LSTM
+		- CNN + LSTM
+		- DNN
+	- Machine Learning
+		- Random Forest
+		- XGBoost
+		- SVM
+		- Ensemble - Voting (Adaboost (DT) +  Bagging (RF) + XGB, Voting=Soft)
+
+6. Evaluation Metrics
+
+		- Accuracy: Overall correctness
+		- Precision: Correct positive predictions / total positive predictions
+		- Recall / Sensitivity: Correct positive predictions / actual positives
+		- Specificity: Correct negative predictions / actual negatives
+		- F1-score: Harmonic mean of precision and recall
+
+7. Flask Deployment
+
+	- User uploads a PCG file via web interface.
+	- Server-side pipeline:
+		- Load and resample audio
+		- Segment audio
+		- Extract audio + metadata features
+		- Predict using trained model (classical ML, DL, or ensemble)
+	- Output:
+		- Diagnosis label (e.g., NORMAL, Abnormal)
+		- Confidence score
+
+8. Extension 
+
+	- The author mentioned to use PCG signal, segmenting them before processing for better result and extracted features used for analysis with CNN model and compared with LSTM and different ML models
+	- As Extension we going to apply ensemble model such as CNN + LSTM and Voting Classifier, which will get better accuracy compare to proposed one,
+	- Along with that we created web application using Flask Framework, where user can upload a sample PCG signal for predicting the result using trained models.

@@ -1,0 +1,7 @@
+models/
+*.pkl
+*.h5
+*.mp4
+*.db
+.ipynb_checkpoints/
+__pycache__/

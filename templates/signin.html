@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Precision Diagnosis - Sign In</title>
+
+        <!-- CSS FILES -->        
+        <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="../static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="../static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+
+    </head>
+    
+    <body id="section_1">
+
+        <header class="site-header">
+            <div class="container">
+                <div class="row">
+
+
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="contact-section section-padding" id="section_6">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5 col-12 mx-auto">
+                            <form class="custom-form contact-form" action="/signin" method="post" role="form">
+                                <h2 class="text-center mb-4">
+                                    <i class="bi-box-arrow-in-right me-2"></i>Sign In
+                                </h2>
+
+                                <p class="text-center mb-4">Access your research account and heart disease detection tools</p>
+
+                                {% if message %}
+                                <div class="alert alert-danger" role="alert">
+                                    <i class="bi-exclamation-triangle me-2"></i>{{ message }}
+                                </div>
+                                {% endif %}
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-bold">
+                                        <i class="bi-person me-2"></i>Username <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text" name="user" id="user" class="form-control" placeholder="Enter your username" required>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-bold">
+                                        <i class="bi-lock me-2"></i>Password <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="password" name="password" id="password" class="form-control" placeholder="Enter your password" required>
+                                </div>
+
+                                <button type="submit" class="form-control btn btn-primary btn-lg">
+                                    <i class="bi-box-arrow-in-right me-2"></i>Sign In
+                                </button>
+
+                                <div class="text-center mt-4">
+                                  
+                                    <p class="mb-0">Don't have an account? 
+                                        <a href="/signup" class="text-primary fw-bold">Sign Up</a>
+                                    </p>
+                                </div>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="../static/js/jquery.min.js"></script>
+        <script src="../static/js/bootstrap.min.js"></script>
+        <script src="../static/js/jquery.sticky.js"></script>
+        <script src="../static/js/click-scroll.js"></script>
+        <script src="../static/js/counter.js"></script>
+        <script src="../static/js/custom.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                // Real-time validation feedback
+                const inputs = document.querySelectorAll('input[required]');
+                inputs.forEach(input => {
+                    input.addEventListener('blur', function() {
+                        if (this.checkValidity()) {
+                            this.classList.remove('is-invalid');
+                            this.classList.add('is-valid');
+                        } else {
+                            this.classList.remove('is-valid');
+                            this.classList.add('is-invalid');
+                        }
+                    });
+                });
+
+                // Auto-focus on username field
+                document.getElementById('user').focus();
+            });
+        </script>
+
+        <style>
+            .contact-form {
+                background: white;
+                border-radius: 15px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                padding: 40px;
+                margin: 20px 0;
+            }
+
+            .form-label {
+                color: #2c3e50;
+                margin-bottom: 8px;
+            }
+
+            .form-control {
+                border-radius: 10px;
+                border: 2px solid #e9ecef;
+                padding: 12px 15px;
+                transition: all 0.3s ease;
+            }
+
+            .form-control:focus {
+                border-color: #007bff;
+                box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+            }
+
+            .form-control.is-valid {
+                border-color: #28a745;
+            }
+
+            .form-control.is-invalid {
+                border-color: #dc3545;
+            }
+
+            .form-text {
+                font-size: 0.875rem;
+                color: #6c757d;
+                margin-top: 5px;
+            }
+
+            .btn-primary {
+                background: linear-gradient(135deg, #007bff, #0056b3);
+                border: none;
+                border-radius: 10px;
+                padding: 15px;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                transition: all 0.3s ease;
+            }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 8px 25px rgba(0,123,255,0.3);
+            }
+
+            .alert {
+                border-radius: 10px;
+                border: none;
+            }
+
+            .form-check-input:checked {
+                background-color: #007bff;
+                border-color: #007bff;
+            }
+
+            .text-primary {
+                color: #007bff !important;
+            }
+
+            .text-danger {
+                color: #dc3545 !important;
+            }
+
+            @media (max-width: 768px) {
+                .contact-form {
+                    padding: 30px 20px;
+                    margin: 10px 0;
+                }
+            }
+        </style>
+
+    </body>
+</html>

@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Precision Diagnosis - Data Visualization Graphs</title>
+
+        <!-- CSS FILES -->        
+        <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="../static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="../static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+
+    </head>
+    
+    <body>
+
+        <header class="site-header">
+            <div class="container">
+                <div class="row">
+                    
+
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar navbar-expand-lg bg-light shadow-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="../static/images/logo.png" class="logo img-fluid" alt="">
+                    <span>
+                        Precision Diagnosis
+                        <small>Medical AI Research</small>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link smoothscroll" href="/home">Prediction</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link smoothscroll" href="/about">Graphs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link smoothscroll" href="../static/Notebook.html">Notebook</a>
+                        </li>
+
+                        <li class="nav-item ms-3">
+                            <a class="nav-link custom-btn custom-border-btn btn" href="/">Log Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+
+            <section class="news-detail-header-section text-center">
+                <div class="section-overlay"></div>
+
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-12 col-12">
+                            <h1 class="text-white">Data Visualization Graphs</h1>
+                            <p class="text-white lead">Model Performance Analysis & Metrics Comparison</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="news-section section-padding">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-12 col-12">
+                            <div class="row">
+                                <!-- Graph 1: Confusion Matrix -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Confusion Matrix</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download.png" class="img-fluid graph-image" alt="Confusion Matrix" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 2: Comparison of Models Across Metrics -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Comparison of Models Across Metrics</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (1).png" class="img-fluid graph-image" alt="Comparison of Models Across Metrics" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 3: Metrics Heatmap: Model Performance -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Metrics Heatmap: Model Performance</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (2).png" class="img-fluid graph-image" alt="Metrics Heatmap: Model Performance" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 4: Accuracy vs F1 Score -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Accuracy vs F1 Score</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (3).png" class="img-fluid graph-image" alt="Accuracy vs F1 Score" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 5: Radar Chart: Model Metrics Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Radar Chart: Model Metrics Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (4).png" class="img-fluid graph-image" alt="Radar Chart: Model Metrics Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 6: Model Accuracy Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Model Accuracy Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (5).png" class="img-fluid graph-image" alt="Model Accuracy Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 7: Model Precision Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Model Precision Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (6).png" class="img-fluid graph-image" alt="Model Precision Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 8: Model Recall(Sens) Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Model Recall(Sens) Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (7).png" class="img-fluid graph-image" alt="Model Recall(Sens) Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 9: Model Specificity Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Model Specificity Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (8).png" class="img-fluid graph-image" alt="Model Specificity Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Graph 10: Model F1 Comparison -->
+                                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                                    <div class="graph-card card h-100">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Model F1 Comparison</h5>
+                                            <div class="graph-container">
+                                                <img src="../static/download (9).png" class="img-fluid graph-image" alt="Model F1 Comparison" data-bs-toggle="modal" data-bs-target="#graphModal" onclick="openGraphModal(this)">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                       
+                           
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+
+
+            <div class="site-footer-bottom">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-md-7 col-12">
+                            <p class="copyright-text mb-0">Copyright © 2025 <a href="#">Precision Diagnosis</a> Research.
+                        	Design: <a href="#" target="_blank">Precision Diagnosis</a></p>
+                        </div>
+                        
+                        <div class="col-lg-6 col-md-5 col-12 d-flex justify-content-center align-items-center mx-auto">
+                            <ul class="social-icon">
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-twitter"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-facebook"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-instagram"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-linkedin"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-youtube"></a>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Graph Zoom Modal -->
+        <div class="modal fade" id="graphModal" tabindex="-1" aria-labelledby="graphModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="graphModalLabel">Graph Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img id="modalGraphImage" src="" class="img-fluid" alt="Graph">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary" onclick="downloadGraph()">Download</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="../static/js/jquery.min.js"></script>
+        <script src="../static/js/bootstrap.min.js"></script>
+        <script src="../static/js/jquery.sticky.js"></script>
+        <script src="../static/js/counter.js"></script>
+        <script src="../static/js/custom.js"></script>
+
+        <script>
+            function openGraphModal(img) {
+                const modalImage = document.getElementById('modalGraphImage');
+                const modalTitle = document.getElementById('graphModalLabel');
+                
+                modalImage.src = img.src;
+                modalImage.alt = img.alt;
+                modalTitle.textContent = img.alt;
+                
+                // Store the image source for download
+                modalImage.dataset.downloadSrc = img.src;
+            }
+            
+            function downloadGraph() {
+                const img = document.getElementById('modalGraphImage');
+                const link = document.createElement('a');
+                link.href = img.dataset.downloadSrc;
+                link.download = img.alt.replace(/[^a-z0-9]/gi, '_').toLowerCase() + '.png';
+                link.click();
+            }
+        </script>
+
+        <style>
+            .graph-card {
+                border: none;
+                border-radius: 15px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                transition: all 0.3s ease;
+                overflow: hidden;
+            }
+            
+            .graph-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            }
+            
+            .graph-container {
+                position: relative;
+                overflow: hidden;
+                border-radius: 10px;
+                background: #f8f9fa;
+                padding: 10px;
+            }
+            
+            .graph-image {
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 8px;
+                max-height: 250px;
+                object-fit: contain;
+            }
+            
+            .graph-image:hover {
+                transform: scale(1.05);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            }
+            
+            .card-title {
+                font-weight: 600;
+                color: #2c3e50;
+                margin-bottom: 15px;
+                font-size: 1.1rem;
+            }
+            
+            .modal-xl {
+                max-width: 90%;
+            }
+            
+            #modalGraphImage {
+                max-height: 70vh;
+                width: auto;
+                border-radius: 10px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            }
+            
+            .modal-content {
+                border-radius: 15px;
+                border: none;
+            }
+            
+            .modal-header {
+                background: linear-gradient(135deg, #007bff, #0056b3);
+                color: white;
+                border-radius: 15px 15px 0 0;
+            }
+            
+            .btn-close {
+                filter: invert(1);
+            }
+            
+            @media (max-width: 768px) {
+                .graph-image {
+                    max-height: 200px;
+                }
+                
+                .modal-xl {
+                    max-width: 95%;
+                }
+                
+                #modalGraphImage {
+                    max-height: 60vh;
+                }
+            }
+        </style>
+
+    </body>
+</html>

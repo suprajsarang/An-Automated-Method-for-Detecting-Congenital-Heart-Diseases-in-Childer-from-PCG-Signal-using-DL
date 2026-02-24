@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Precision Diagnosis - Automated Heart Disease Detection Research</title>
+
+        <!-- CSS FILES -->        
+        <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="../static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="../static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+
+    </head>
+    
+    <body id="section_1">
+
+        <header class="site-header">
+            <div class="container">
+                <div class="row">
+
+
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar navbar-expand-lg bg-light shadow-lg">
+            <div class="container">
+                <a class="navbar-brand" href="/home">
+                    <img src="../static/images/logo.png" class="logo img-fluid" alt="Kind Heart Charity">
+                    <span>
+                        Precision Diagnosis
+                        <small>Medical AI Research</small>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#section_2">Prediction</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="/about">Graphs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="../static/Notebook.html">Notebook</a>
+                        </li>
+                        <li class="nav-item ms-3">
+                            <a class="nav-link custom-btn custom-border-btn btn" href="/">Log Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+
+            <section class="hero-section hero-section-full-height">
+                <div class="container-fluid">
+                    <div class="row">
+
+                        <div class="col-lg-12 col-12 p-0">
+                            <div id="hero-slide" class="carousel carousel-fade slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="../static/images/slide/volunteer-helping-with-donation-box.jpg" class="carousel-image img-fluid" alt="...">
+                                        
+                                        <div class="carousel-caption d-flex flex-column justify-content-end">
+                                            <h1>Diagnosis</h1>
+                                            
+                                            <p>Automated Detection of Congenital Heart Diseases in Children</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="../static/images/slide/volunteer-selecting-organizing-clothes-donations-charity.jpg" class="carousel-image img-fluid" alt="...">
+                                        
+                                        <div class="carousel-caption d-flex flex-column justify-content-end">
+                                            <h1>Neural Networks</h1>
+                                            
+                                            <p>Advanced AI Technology for Medical Diagnosis</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="../static/images/slide/medium-shot-people-collecting-donations.jpg" class="carousel-image img-fluid" alt="...">
+                                        
+                                        <div class="carousel-caption d-flex flex-column justify-content-end">
+                                            <h1>Phonocardiogram Analysis</h1>
+                                            
+                                            <p>Revolutionary Heart Sound Signal Processing</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button class="carousel-control-prev" type="button" data-bs-target="#hero-slide" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+
+                                <button class="carousel-control-next" type="button" data-bs-target="#hero-slide" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="section-padding section-bg" id="section_2">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-12 col-12 text-center mb-5">
+                            <h2 class="mb-3">Heart Sound Analysis</h2>
+                            <p class="lead">Upload phonocardiogram audio for automated heart disease detection</p>
+                        </div>
+
+                        <div class="col-lg-8 col-12 mx-auto">
+                            <form class="custom-form upload-form p-5 bg-white rounded shadow-lg" id="heartAnalysisForm" method="POST" action="/home" enctype="multipart/form-data">
+                                <div class="row">
+                                    <!-- Audio Upload Section -->
+                                    <div class="col-lg-12 col-12 mb-4">
+                                        <label class="form-label fw-bold">
+                                            <i class="bi-cloud-upload me-2"></i>Heart Sound Audio File
+                                        </label>
+                                        <div class="upload-area text-center p-4 border-2 border-dashed border-primary rounded position-relative" id="uploadArea">
+                                            <div class="upload-content">
+                                                <i class="bi-cloud-upload display-1 text-primary mb-3"></i>
+                                                <h5 class="mb-2">Upload Heart Sound Audio</h5>
+                                                <p class="text-muted mb-3">Drag & drop your phonocardiogram audio file here or click to browse</p>
+                                                <input type="file" id="audioFile" name="file" accept="audio/*" class="d-none" required>
+                                                <button type="button" class="btn btn-primary" onclick="document.getElementById('audioFile').click()">
+                                                    <i class="bi-upload me-2"></i>Choose Audio File
+                                                </button>
+                                            </div>
+                                            <div class="upload-progress d-none">
+                                                <div class="progress mb-3">
+                                                    <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                                                </div>
+                                                <p class="text-success"><i class="bi-check-circle me-2"></i>Uploading...</p>
+                                            </div>
+                                            
+                                            <div class="file-preview d-none">
+                                                <div class="preview-content p-3 bg-light rounded border">
+                                                    <div class="d-flex align-items-center">
+                                                        <i class="bi-file-earmark-music text-primary me-3" style="font-size: 2rem;"></i>
+                                                        <div class="flex-grow-1">
+                                                            <h6 class="mb-1 file-name">File Name</h6>
+                                                            <small class="text-muted file-size">File Size</small>
+                                                        </div>
+                                                        <button type="button" class="btn btn-sm btn-outline-danger" onclick="removeFile()">
+                                                            <i class="bi-x"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Patient Information -->
+                                    <div class="col-lg-6 col-12 mb-4">
+                                        <label class="form-label fw-bold">
+                                            <i class="bi-person me-2"></i>Gender <span class="text-danger">*</span>
+                                        </label>
+                                        <div class="row">
+                                            <div class="col-6">
+                                                <div class="form-check form-check-radio">
+                                                    <input class="form-check-input" type="radio" name="gender" id="male" value="M" required>
+                                                    <label class="form-check-label d-flex align-items-center" for="male">
+                                                        <i class="bi-gender-male me-2 text-primary"></i>Male
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="form-check form-check-radio">
+                                                    <input class="form-check-input" type="radio" name="gender" id="female" value="F" required>
+                                                    <label class="form-check-label d-flex align-items-center" for="female">
+                                                        <i class="bi-gender-female me-2 text-danger"></i>Female
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-12 mb-4">
+                                        <label class="form-label fw-bold">
+                                            <i class="bi-calendar me-2"></i>Age (in days) <span class="text-danger">*</span>
+                                        </label>
+                                        <div class="input-group">
+                                            <input type="number" class="form-control" id="age" name="age" placeholder="Enter age in days" min="0" max="43800" required>
+                                            <span class="input-group-text">days</span>
+                                        </div>
+                                    </div>
+
+
+
+
+
+                                    <!-- Analysis Button -->
+                                    <div class="col-lg-12 col-12 text-center">
+                                        <button type="submit" class="btn btn-success btn-lg px-5" id="analyzeBtn">
+                                            <i class="bi-heart-pulse me-2"></i>Analyze Heart Sound
+                                        </button>
+                                        <button type="reset" class="btn btn-outline-secondary btn-lg px-5 ms-3">
+                                            <i class="bi-arrow-clockwise me-2"></i>Reset Form
+                                        </button>
+                                        <p class="text-muted mt-3 small">
+                                            <i class="bi-shield-check me-1"></i>
+                                            Your data is secure and will be processed using advanced AI algorithms
+                                        </p>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+
+            <div class="site-footer-bottom">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-md-7 col-12">
+                            <p class="copyright-text mb-0">Copyright © 2025 <a href="#">Precision Diagnosis</a> Research.
+                        	Design: <a href="#" target="_blank">Precision Diagnosis</a></p>
+                        </div>
+                        
+                        <div class="col-lg-6 col-md-5 col-12 d-flex justify-content-center align-items-center mx-auto">
+                            <ul class="social-icon">
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-twitter"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-facebook"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-instagram"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-linkedin"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-youtube"></a>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="../static/js/jquery.min.js"></script>
+        <script src="../static/js/bootstrap.min.js"></script>
+        <script src="../static/js/jquery.sticky.js"></script>
+        <script src="../static/js/click-scroll.js"></script>
+        <script src="../static/js/counter.js"></script>
+        <script src="../static/js/custom.js"></script>
+
+        
+            <!-- Custom CSS for animations -->
+            <style>
+                .upload-area {
+                    transition: all 0.3s ease;
+                    cursor: pointer;
+                }
+                
+                .upload-area:hover {
+                    border-color: #0d6efd !important;
+                    background-color: rgba(13, 110, 253, 0.05);
+                    transform: translateY(-2px);
+                }
+                
+                .upload-area.dragover {
+                    border-color: #198754 !important;
+                    background-color: rgba(25, 135, 84, 0.1);
+                    transform: scale(1.02);
+                }
+                
+                .form-check-radio .form-check-input:checked {
+                    background-color: #0d6efd;
+                    border-color: #0d6efd;
+                }
+                
+                .result-item {
+                    transition: all 0.3s ease;
+                    animation: fadeInUp 0.6s ease-out;
+                }
+                
+                .result-item:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+                }
+                
+                @keyframes fadeInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                
+                .upload-form {
+                    animation: slideInUp 0.8s ease-out;
+                }
+                
+                @keyframes slideInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(50px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                
+                .btn {
+                    transition: all 0.3s ease;
+                }
+                
+                .btn:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+                }
+                
+                .file-preview {
+                    animation: fadeInUp 0.5s ease-out;
+                }
+                
+                .preview-content {
+                    background: linear-gradient(135deg, #f8f9fa, #e9ecef) !important;
+                    border: 2px solid #dee2e6 !important;
+                    transition: all 0.3s ease;
+                }
+                
+                .preview-content:hover {
+                    border-color: #007bff !important;
+                    box-shadow: 0 4px 15px rgba(0,123,255,0.1);
+                }
+                
+                .file-name {
+                    color: #2c3e50;
+                    font-weight: 600;
+                }
+                
+                .file-size {
+                    color: #6c757d;
+                }
+                
+                @keyframes fadeInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(20px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+            </style>
+
+            <!-- JavaScript for drag and drop functionality and file preview -->
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    const uploadArea = document.getElementById('uploadArea');
+                    const audioFile = document.getElementById('audioFile');
+                    const uploadContent = document.querySelector('.upload-content');
+                    const filePreview = document.querySelector('.file-preview');
+                    
+                    // Drag and drop functionality
+                    uploadArea.addEventListener('dragover', function(e) {
+                        e.preventDefault();
+                        uploadArea.classList.add('dragover');
+                    });
+                    
+                    uploadArea.addEventListener('dragleave', function(e) {
+                        e.preventDefault();
+                        uploadArea.classList.remove('dragover');
+                    });
+                    
+                    uploadArea.addEventListener('drop', function(e) {
+                        e.preventDefault();
+                        uploadArea.classList.remove('dragover');
+                        const files = e.dataTransfer.files;
+                        if (files.length > 0) {
+                            handleFileSelection(files[0]);
+                        }
+                    });
+                    
+                    // File input change
+                    audioFile.addEventListener('change', function(e) {
+                        if (e.target.files.length > 0) {
+                            handleFileSelection(e.target.files[0]);
+                        }
+                    });
+                    
+                    // Handle file selection
+                    function handleFileSelection(file) {
+                        if (file.type.startsWith('audio/')) {
+                            // Show file preview
+                            showFilePreview(file);
+                        } else {
+                            alert('Please select an audio file.');
+                            audioFile.value = '';
+                        }
+                    }
+                    
+                    // Show file preview
+                    function showFilePreview(file) {
+                        const fileName = file.name;
+                        const fileSize = formatFileSize(file.size);
+                        
+                        // Update preview content
+                        document.querySelector('.file-name').textContent = fileName;
+                        document.querySelector('.file-size').textContent = fileSize;
+                        
+                        // Hide upload content and show preview
+                        uploadContent.classList.add('d-none');
+                        filePreview.classList.remove('d-none');
+                    }
+                    
+                    // Format file size
+                    function formatFileSize(bytes) {
+                        if (bytes === 0) return '0 Bytes';
+                        const k = 1024;
+                        const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+                        const i = Math.floor(Math.log(bytes) / Math.log(k));
+                        return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+                    }
+                    
+                    // Remove file function (called from button)
+                    window.removeFile = function() {
+                        audioFile.value = '';
+                        filePreview.classList.add('d-none');
+                        uploadContent.classList.remove('d-none');
+                    };
+                });
+            </script>
+
+    </body>
+</html>
